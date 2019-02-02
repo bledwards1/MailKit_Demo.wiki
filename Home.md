@@ -41,8 +41,8 @@ Step 2 – Update the variables inside of the code sample downloaded as shown in
 
 Lines to modify: 30, 31, and 32 (optional), 37. Feel free to edit any of the others if you’d like to modify such as 
 the subject line, etc.
-
-```                using (var client = new SmtpClient())
+```
+                using (var client = new SmtpClient())
                 {
                     message.From.Add(new MailboxAddress("Name", "FromEmail"));
                     message.To.Add(new MailboxAddress("Name", "ToEmail"));
