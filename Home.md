@@ -43,21 +43,21 @@ Lines to modify: 30, 31, and 32 (optional), 37. Feel free to edit any of the oth
 the subject line, etc.
 
 `              using (var client = new SmtpClient())`
-                `{`
-                    `message.From.Add(new MailboxAddress("Name", "FromEmail"));`
-                    `message.To.Add(new MailboxAddress("Name", "ToEmail"));`
-                    `message.Subject = "Google Test Message from web app";`
+                {
+                    message.From.Add(new MailboxAddress("Name", "FromEmail"));`
+                    message.To.Add(new MailboxAddress("Name", "ToEmail"));`
+                    message.Subject = "Google Test Message from web app";`
 
-                    `client.Connect("smtp.gmail.com", 465, SecureSocketOptions.SslOnConnect);`
+                    client.Connect("smtp.gmail.com", 465, SecureSocketOptions.SslOnConnect);`
 
-                    `// Go to Google Profile to generate an app password rather than using your real password here`
-                    `client.Authenticate("FromEmail", "GoogleAppID");`
+                    // Go to Google Profile to generate an app password rather than using your real password here`
+                    client.Authenticate("FromEmail", "GoogleAppID");`
 
-                    `client.Send(message);`
-                    `client.Disconnect(true);`
+                    client.Send(message);`
+                    client.Disconnect(true);`
 
-                    `TextBox1.Text = "Message Sent!";`
-                `}`
-        
+                    TextBox1.Text = "Message Sent!";`
+                }
+`
 
 Step 3 – Run the code and check for an email sample!
