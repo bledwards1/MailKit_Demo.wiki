@@ -38,6 +38,8 @@ _**Code Snippet needed**_
 Step 1 – Clone the GitHub Repository https://github.com/bledwards1/MailKit_AzureWebApps_Demo
 
 Step 2 – Update the variables inside of the code sample downloaded as shown in the screenshots. The only file you should have to modify is the Default.aspx
-	Lines to modify: 30, 31, and 32 (optional), 37. Feel free to edit any of the others if you’d like to modify such as the subject line, etc.
+
+	Lines to modify: 30, 31, and 32 (optional), 37. Feel free to edit any of the others if you’d like to modify such as 
+        the subject line, etc.
 
 Step 3 – Run the code and check for an email sample!
