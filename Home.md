@@ -33,7 +33,7 @@ Take note of the password. It will look like this:
 Step 2 – Install Visual Studio (if needed).
 ### Part II – Copying / Programming
 
-Code Snippet needed
+_**Code Snippet needed**_
 
 Step 1 – Clone the GitHub Repository https://github.com/bledwards1/MailKit_AzureWebApps_Demo
 
