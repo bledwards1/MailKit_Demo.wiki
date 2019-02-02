@@ -14,21 +14,21 @@ https://gmail.com then click in the upper right on your avatar and click “Goog
 
 Click Security. If you already have 2 step verification and app passwords enabled, click on App Passwords to generate a new one. If you do not, then you will need to enable these to complete this walkthrough / guide.
 
-https://msdnshared.blob.core.windows.net/media/2019/02/Google_Security_Display.png
+![](https://msdnshared.blob.core.windows.net/media/2019/02/Google_Security_Display.png)
 
 On the step below if you do not have 2 factor authentication enabled and verified with your phone, you will need to do that, first.
 
 Next you will need to generate the password to use:
 
-![]https://msdnshared.blob.core.windows.net/media/2019/02/Gmail_Security_Center.png
+![](https://msdnshared.blob.core.windows.net/media/2019/02/Gmail_Security_Center.png)
 
 Now to generate the actual password. Use whichever name you are comfortable with.
  
-![]https://msdnshared.blob.core.windows.net/media/2019/02/Gmail_Security_Center_Generate_Code.png
+![](https://msdnshared.blob.core.windows.net/media/2019/02/Gmail_Security_Center_Generate_Code.png)
 
 Take note of the password. It will look like this: 
  
-![]https://msdnshared.blob.core.windows.net/media/2019/02/App_Password.png
+![](https://msdnshared.blob.core.windows.net/media/2019/02/App_Password.png)
 
 Step 2 – Install Visual Studio (if needed).
 Part II – Copying / Programming
