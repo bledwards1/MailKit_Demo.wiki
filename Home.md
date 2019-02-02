@@ -1,6 +1,6 @@
-How to send emails through Azure Web Apps using Google / Gmail
+# How to send emails through Azure Web Apps using Google / Gmail
 
-Part I – Configuring Google to use App Passwords
+### Part I – Configuring Google to use App Passwords
 
 Quick note before proceeding: This is not a ‘once and done’ secret or app generation concept, this is unique to the gmail address and will need to be done for each and every email address that you wish to send emails from.
 
@@ -31,10 +31,10 @@ Take note of the password. It will look like this:
 ![](https://msdnshared.blob.core.windows.net/media/2019/02/App_Password.png)
 
 Step 2 – Install Visual Studio (if needed).
-Part II – Copying / Programming
+### Part II – Copying / Programming
 
-Preface with MailKit mention
 Code Snippet needed
+
 Step 1 – Clone the GitHub Repository https://github.com/bledwards1/MailKit_AzureWebApps_Demo
 
 Step 2 – Update the variables inside of the code sample downloaded as shown in the screenshots. The only file you should have to modify is the Default.aspx
